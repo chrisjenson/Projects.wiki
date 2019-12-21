@@ -40,9 +40,3 @@ This page includes all information you need to start developing and contributing
 
 
 #### The application should be available in the browser at [localhost:3000](https://localhost:3000)
-
-
-## How to Contribute:
-In order to contribute to this project, follow the guidelines for the base SERVD project to get up and running. For code, please follow the same patterns and documentation as the code you find in the application. For documenting bugs and potential enhancements, raise an issue with the appropriate tag, providing a description of what you've found for others to see. Please find the existing issues with the 'Enhancements' tag for ideas to get started on.
-
-To merge your changes to the master branch, contact the current administrator, and have them perform a code review on your branch. They will handle merge and resolve any conflicts that occur. 
